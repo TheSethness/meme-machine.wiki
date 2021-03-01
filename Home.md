@@ -2,7 +2,7 @@ Welcome to the meme-machine wiki!
 
 * [MVP List](https://github.com/TheSethness/meme-machine/wiki/MVP-List)
 
-* [Technologies](#)
+* [Technologies](https://github.com/TheSethness/meme-machine/wiki/Technologies)
 
 * [Project Wireframes](#)
 

@@ -1,6 +1,6 @@
 Welcome to the meme-machine wiki!
 
-* [MVP List](#)
+* [MVP List](https://github.com/TheSethness/meme-machine/wiki/MVP-List)
 
 * [Technologies](#)
 

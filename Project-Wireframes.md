@@ -1,1 +1,1 @@
-![step 1 meme machine](./dist/images/step-1.png)
+![step 1 meme machine](https://github.com/TheSethness/meme-machine/blob/main/dist/images/step-1.png)

@@ -1,0 +1,1 @@
+![step 1 meme machine](./dist/images/step-1.png)

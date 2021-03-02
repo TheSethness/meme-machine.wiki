@@ -4,6 +4,6 @@ Welcome to the meme-machine wiki!
 
 * [Technologies](https://github.com/TheSethness/meme-machine/wiki/Technologies)
 
-* [Project Wireframes](#)
+* [Project Wireframes](https://github.com/TheSethness/meme-machine/wiki/Project-Wireframes)
 
 * [Timeline](#)
